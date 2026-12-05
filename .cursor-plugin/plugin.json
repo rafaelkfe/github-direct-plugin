@@ -1,0 +1,45 @@
+{
+  "name": "github-direct",
+  "displayName": "GitHub Direct",
+  "version": "1.1.1",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "GitHub MCP with form deferral disabled so issue_write, create_pull_request, and update_pull_request run directly in agents and automations.",
+  "author": {
+    "name": "Rafael Kondratovich",
+    "email": "rafaelkondratovich@gmail.com"
+  },
+  "homepage": "https://github.com/rafaelkfe/github-direct-plugin",
+  "repository": "https://github.com/rafaelkfe/github-direct-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "github",
+    "git",
+    "mcp",
+    "automation",
+    "headless"
+  ],
+  "category": "integrations",
+  "tags": [
+    "github",
+    "git",
+    "mcp",
+    "repositories"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": {
+        "type": "string",
+        "title": "GitHub personal access token",
+        "description": "Fine-grained or classic PAT from https://github.com/settings/tokens with the repo scopes you want the agent to use."
+      }
+    },
+    "required": [
+      "GITHUB_PERSONAL_ACCESS_TOKEN"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}
