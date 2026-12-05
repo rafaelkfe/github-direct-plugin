@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "github-direct": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${env:GITHUB_PERSONAL_ACCESS_TOKEN}",
+        "X-MCP-Features": "mcp_apps_disable_form_deferral"
+      }
+    }
+  }
+}
