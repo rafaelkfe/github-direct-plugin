@@ -1,0 +1,17 @@
+{
+  "name": "github-direct-marketplace",
+  "owner": {
+    "name": "Rafael Kondratovich",
+    "email": "rafaelkondratovich@gmail.com"
+  },
+  "metadata": {
+    "description": "Fixed GitHub Cursor plugin that disables MCP App form deferral for headless agents"
+  },
+  "plugins": [
+    {
+      "name": "github-direct",
+      "source": ".",
+      "description": "GitHub MCP with X-MCP-Features: mcp_apps_disable_form_deferral so writes run without interactive forms."
+    }
+  ]
+}
